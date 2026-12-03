@@ -2,9 +2,14 @@
   "game": "Doomsday",
   "versions": [
     {
-      "version": "sigma",
+      "version": "testing1",
       "platform": "Linux",
-      "download_url": "https://github.com/s0bzy/Doomsday/releases/download/0.8.0/build0.7.1.zip"
+      "download_url": "https://github.com/s0bzy/Doomsday/releases/download/0.8.0/test.build.2.zip"
+    },
+    {
+      "version": "testing1",
+      "platform": "Windows",
+      "download_url": "https://github.com/s0bzy/Doomsday/releases/download/0.8.0/test.build.2win.zip"
     },
   ]
 }
