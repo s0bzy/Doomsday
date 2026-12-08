@@ -2,6 +2,16 @@
   "game": "Doomsday",
   "versions": [
     {
+      "version": "playtesting2",
+      "platform": "Linux",
+      "download_url": "https://github.com/s0bzy/Doomsday/releases/download/playtest2/testbuild2.zip"
+    },
+    {
+      "version": "playtesting2",
+      "platform": "Windows",
+      "download_url": "https://github.com/s0bzy/Doomsday/releases/download/playtest2/testbuild2win.zip"
+    },
+    {
       "version": "testing1",
       "platform": "Linux",
       "download_url": "https://github.com/s0bzy/Doomsday/releases/download/0.8.0/test.build.2.zip"
