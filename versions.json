@@ -2,6 +2,16 @@
   "game": "[loveorama]",
   "versions": [
     {
+      "version": "playtesting3",
+      "platform": "Linux",
+      "download_url": "https://github.com/s0bzy/Doomsday/releases/download/playtest3/Playtest3LIN.zip"
+    },
+    {
+      "version": "playtesting3",
+      "platform": "Windows",
+      "download_url": "https://github.com/s0bzy/Doomsday/releases/download/playtest3/Playtest3WIN.zip"
+    },
+    {
       "version": "playtesting2",
       "platform": "Linux",
       "download_url": "https://github.com/s0bzy/Doomsday/releases/download/playtest2/testbuild2.zip"
