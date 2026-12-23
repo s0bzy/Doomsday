@@ -1,8 +1,10 @@
 {
-  "game": "[loveorama]",
+  "game": [
+    "loveorama"
+  ],
   "versions": [
     {
-      "version": "playtesting4",
+      "version": "Playtesting 4",
       "platform": "Windows",
       "download_url": "https://github.com/s0bzy/Doomsday/releases/download/playtest4/Playtest4WIN.zip"
     },
@@ -35,6 +37,6 @@
       "version": "testing1",
       "platform": "Windows",
       "download_url": "https://github.com/s0bzy/Doomsday/releases/download/0.8.0/test.build.2win.zip"
-    },
+    }
   ]
 }
