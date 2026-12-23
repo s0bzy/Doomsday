@@ -2,37 +2,37 @@
   "game": "loveorama",
   "versions": [
     {
-      "version": "Playtesting 4",
+      "version": "Playtesting 4 (Windows)",
       "platform": "Windows",
       "download_url": "https://github.com/s0bzy/Doomsday/releases/download/playtest4/Playtest4WIN.zip"
     },
     {
-      "version": "playtesting3",
+      "version": "Playtesting 3 (Linux)",
       "platform": "Linux",
       "download_url": "https://github.com/s0bzy/Doomsday/releases/download/playtest3/Playtest3LIN.zip"
     },
     {
-      "version": "playtesting3",
+      "version": "Playtesting 3 (Windows)",
       "platform": "Windows",
       "download_url": "https://github.com/s0bzy/Doomsday/releases/download/playtest3/Playtest3WIN.zip"
     },
     {
-      "version": "playtesting2",
+      "version": "Playtesting 2 (Linux)",
       "platform": "Linux",
       "download_url": "https://github.com/s0bzy/Doomsday/releases/download/playtest2/testbuild2.zip"
     },
     {
-      "version": "playtesting2",
+      "version": "Playtesting 2 (Windows)",
       "platform": "Windows",
       "download_url": "https://github.com/s0bzy/Doomsday/releases/download/playtest2/testbuild2win.zip"
     },
     {
-      "version": "testing1",
+      "version": "Testing 1 (Linux)",
       "platform": "Linux",
       "download_url": "https://github.com/s0bzy/Doomsday/releases/download/0.8.0/test.build.2.zip"
     },
     {
-      "version": "testing1",
+      "version": "Testing 1 (Windows)",
       "platform": "Windows",
       "download_url": "https://github.com/s0bzy/Doomsday/releases/download/0.8.0/test.build.2win.zip"
     }
